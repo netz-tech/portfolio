@@ -1,50 +1,125 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Home | Netz</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Netz — developer, designer and community builder. Explore my projects, experience and contact information.">
+<title>Netz — Personal Portfolio</title>
 <link rel="stylesheet" href="style.css">
 <script defer src="script.js"></script>
-<style>
-.hero {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    padding: 2rem;
-}
-
-.profile-pic {
-    width: 180px;
-    height: 180px;
-    border-radius: 50%;
-    object-fit: cover;
-    margin-bottom: 1rem;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-}
-</style>
 </head>
 <body>
-<header>
-<nav class="navbar" id="navbar">
-    <a href="index.html" class="nav-link">Home</a>
-    <a href="about.html" class="nav-link">About</a>
-    <a href="contributions.html" class="nav-link">Previous Work</a>
-    <a href="contact.html" class="nav-link">Contact</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="glass">
+<a class="brand" href="#home" aria-label="Netz home">
+<svg width="29" height="29" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="logo" x2="1" y2="1"><stop stop-color="#d6c6ff"/><stop offset="1" stop-color="#824aff"/></linearGradient></defs><path d="M3 27V5H9L23 20V5H29V27H23L9 12V27Z" fill="url(#logo)"/></svg>Netz</a>
+<nav id="nav" aria-label="Main navigation">
+<a href="#home">Home</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
 </nav>
+<div class="tools">
+<button class="round" id="theme" aria-label="Switch to light mode">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><g id="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g><path id="moon" d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/></svg>
+</button>
+<button class="round" id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg></button>
+</div>
 </header>
-
-<main class="centered page-transition">
-<section class="hero">
-    <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ242M254NXRvOGxlZTdndG1lbG42dWZjdW94YmltdzBxZmEzZ29ubiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/8rXRy8mvBmnLcnXFIO/giphy.gif" alt="Profile" class="profile-pic">
-    <h2>Hello, I'm Netz</h2>
-    <p>Web Developer | Designer | Creator</p>
-    <a href="contributions.html" class="ios-btn colorful-btn">View My Work</a>
+<main id="main">
+<section id="home" class="hero">
+<canvas id="art" aria-hidden="true"></canvas>
+<div class="wrap">
+<div class="eyebrow">Personal portfolio</div>
+<h1>Netz<span>.</span></h1>
+<h2>Developer & community builder.</h2>
+<p>I build websites, manage gaming servers, and create tools that make online communities easier to run.</p>
+<div class="actions">
+<a class="btn primary" href="#work">Explore my work <span>↓</span></a>
+<a class="btn glass" href="#contact">Get in touch <span>↗</span></a>
+</div></div>
 </section>
-</main>
-
-<button id="theme-toggle" class="ios-toggle bottom-right"></button>
+<div class="wrap">
+<section id="work" class="block">
+<div class="eyebrow">Portfolio</div>
+<div class="sectionhead"><h2 class="title">Selected work.</h2><a class="sub" href="https://github.com/netz-tech" target="_blank" rel="noopener">Visit GitHub ↗</a></div>
+<div class="grid">
+<article class="project glass">
+<div class="visual palm">
+<svg viewBox="0 0 500 280" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+<linearGradient id="sunset" x2="0" y2="1"><stop stop-color="#fff3bd"/><stop offset="1" stop-color="#ff8568"/></linearGradient>
+<linearGradient id="water" x2="0" y2="1"><stop stop-color="#9a547a"/><stop offset="1" stop-color="#171731"/></linearGradient>
+<g id="tree" fill="#17152e">
+<path d="M0 0Q-20 75 12 181H25Q-14 64 0 0"/>
+<path d="M0 0Q-48-35-78 7Q-35-12 0 0M0 0Q-30-53-63-39Q-21-28 0 0M0 0Q-21-53 12-69Q2-38 0 0M0 0Q33-51 68-28Q31-26 0 0M0 0Q53-21 75 20Q34 4 0 0M0 0Q34 0 43 49Q15 16 0 0M0 0Q-47-3-51 42Q-30 13 0 0"/>
+</g></defs>
+<circle cx="267" cy="144" r="89" fill="url(#sunset)"/>
+<path d="M0 168H500V280H0Z" fill="url(#water)"/>
+<path stroke="#ffc495" opacity=".6" d="M188 175h155m-136 6h111m-98 7h118m-148 9h111m-69 10h90m-103 10h65m-32 11h60m-110 13h78m-47 14h68"/>
+<path d="M0 175V130H20V148H48V116H67V138H93V123H104V144H128V152H151V143H178V162H201V169H500V178Z" fill="#3d284d"/>
+<path d="M500 173V115H474V130H458V94H439V139H422V125H403V152H385V141H369V153H353V163H325V174Z" fill="#332448"/>
+<use href="#tree" transform="translate(77 83) scale(1.25)"/>
+<use href="#tree" transform="translate(437 115) scale(.98)"/>
+<path d="M0 235Q76 207 164 258L228 280H0ZM500 222Q405 228 344 280H500Z" fill="#17152e"/>
+<g fill="white" text-anchor="middle" font-family="Arial,sans-serif"><text x="250" y="139" font-size="39" font-weight="900" letter-spacing="-2" stroke="#582652" stroke-width="5" paint-order="stroke">PALMCOAST</text><text x="250" y="159" font-size="12" font-weight="700" letter-spacing="6" fill="#392340">ROLEPLAY</text></g>
+</svg></div>
+<div class="projectbody"><div class="tag">FiveM · Server development</div><div class="projecttitle"><h3><button data-project="palm">PalmCoast Roleplay</button></h3><span class="round">↗</span></div><p>A Florida-based roleplay server with custom systems, departments, and community management tools.</p></div>
+</article>
+<article class="project glass">
+<div class="visual netz">
+<svg viewBox="0 0 500 280" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+<linearGradient id="badge" x2=".75" y2="1"><stop stop-color="#ffffff" stop-opacity=".36"/><stop offset="1" stop-color="#a87aff" stop-opacity=".08"/></linearGradient>
+<linearGradient id="letter" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#cbb3ff"/></linearGradient>
+</defs>
+<g fill="none" stroke="#decaff" opacity=".19">
+<ellipse cx="250" cy="140" rx="230" ry="80" transform="rotate(-24 250 140)"/>
+<ellipse cx="250" cy="140" rx="255" ry="100" transform="rotate(-24 250 140)"/>
+<ellipse cx="250" cy="140" rx="290" ry="120" transform="rotate(-24 250 140)"/>
+<circle cx="250" cy="140" r="125"/></g>
+<g fill="#eee4ff"><circle cx="103" cy="225" r="3"/><circle cx="404" cy="53" r="4"/><circle cx="80" cy="65" r="2"/><circle cx="405" cy="188" r="2"/></g>
+<circle cx="250" cy="140" r="100" fill="url(#badge)" stroke="#ffffff65"/>
+<circle cx="250" cy="140" r="91" fill="#25184b44" stroke="#ffffff25"/>
+<path d="M204 167V82H227L274 134V82H297V167H274L227 116V167Z" fill="url(#letter)"/>
+<text x="250" y="195" fill="white" font-family="Arial" font-size="13" text-anchor="middle" font-weight="600" letter-spacing="4">COMMUNITY</text>
+</svg></div>
+<div class="projectbody"><div class="tag">Discord · Automation</div><div class="projecttitle"><h3><button data-project="netz">Netz Community</button></h3><span class="round">↗</span></div><p>A Discord community with custom verification, moderation, support, leveling, and economy systems.</p></div>
+</article></div>
+<div class="experience glass">
+<div><div class="tag">Leadership experience</div><h3>Relations Coordinator</h3><p class="sub">Managed partnerships and created social media content for a gaming community approaching 20,000 members.</p></div>
+<button class="round" data-project="relations" aria-label="View leadership experience">↗</button>
+</div></section>
+<section id="about" class="block about">
+<div><div class="eyebrow">About me</div><h2 class="title">Behind the<br>projects.</h2><div class="chips"><span>Web development</span><span>FiveM</span><span>Discord</span><span>Leadership</span></div></div>
+<div class="copy"><p><strong>Hey, I’m Netz.</strong> I’ve always been interested in what happens behind the scenes of the games and communities I enjoy.</p><p>That curiosity got me into managing servers, learning to code, and building tools that solve everyday problems for members and staff.</p><p>I’m still learning, and most of that comes from working on real projects, figuring out what breaks, and finding better ways to build things.</p></div>
+</section>
+<section id="contact" class="block">
+<div class="contact glass">
+<div class="eyebrow">Contact</div>
+<h2 class="title">Let’s build something.</h2>
+<p>Have a project in mind or a question about my work?</p>
+<div class="actions"><button class="btn primary" id="compose">Write a message <span>↗</span></button><button class="btn glass" id="discord">Copy Discord username</button></div>
+<div class="links"><span>Discord · netz_tech</span><a href="https://github.com/netz-tech" target="_blank" rel="noopener">GitHub ↗</a></div>
+</div></section>
+<footer><span>© <span id="year"></span> Netz</span><a href="#home">Back to top ↑</a></footer>
+</div></main>
+<dialog id="details" aria-labelledby="detailTitle">
+<button class="close round" aria-label="Close details">×</button>
+<div class="tag" id="detailTag"></div><h2 id="detailTitle"></h2><p id="detailCopy"></p><div id="detailChips" class="chips"></div>
+<a id="invite" class="btn primary" style="margin-top:24px" href="https://discord.gg/palmcoastrp" target="_blank" rel="noopener">Visit Discord ↗</a>
+</dialog>
+<dialog id="message" aria-labelledby="messageTitle">
+<button class="close round" aria-label="Close message">×</button>
+<div class="tag">Contact Netz</div>
+<h2 id="messageTitle">Write a message.</h2>
+<p>Create a message to copy and send to netz_tech on Discord. Nothing is submitted here.</p>
+<form id="form" method="dialog">
+<label for="name">Your name</label><input id="name" required maxlength="80" autocomplete="name">
+<label for="email">Email (optional)</label><input id="email" type="email" maxlength="254" autocomplete="email">
+<label for="subject">Subject</label><input id="subject" required maxlength="120">
+<label for="body">Message</label><textarea id="body" required maxlength="1500"></textarea>
+<button class="btn primary" type="submit">Copy message</button>
+<p id="feedback" role="status"></p>
+<textarea id="fallback" aria-label="Message to copy manually" readonly hidden></textarea>
+</form></dialog>
+<div id="notice" role="status"></div>
 </body>
 </html>

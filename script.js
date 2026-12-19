@@ -47,7 +47,7 @@ current();
 const invites = {
   palm: 'https://discord.gg/CPmMpFek6f',
   netz: 'https://discord.gg/2KYxAZMdAB',
-  relations: 'https://discord.gg/jgvrp'
+  relations: 'https://discord.gg/2pMBAnnTy6'
 };
 
 const projects = {

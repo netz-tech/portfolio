@@ -44,10 +44,16 @@ addEventListener('scroll', current, {passive:true});
 addEventListener('resize', current);
 current();
 
+const invites = {
+  palm: 'https://discord.gg/CPmMpFek6f',
+  netz: 'https://discord.gg/2KYxAZMdAB',
+  relations: 'https://discord.gg/jgvrp'
+};
+
 const projects = {
   palm: ['FiveM · Owner & operator','PalmCoast Roleplay','I run a Florida-based FiveM roleplay server. My work includes department permissions, duty systems, vehicle configuration, and the tools staff use to manage the server.',['FiveM','Lua','Server management','Discord integration']],
   netz: ['Discord · Community owner','Netz Community','I’ve been building a set of custom Discord automations for the community. These include member verification, support tickets, staff management, giveaways, and an economy with businesses and jobs.',['SCNX','Automation','Community design']],
-  relations: ['Experience · Management','Relations Coordinator','I worked my way up to Relations Coordinator on a gaming community’s management team. I coordinated partnerships with other servers and created TikTok content to help bring in new members. The community was approaching 20,000 members at the time.',['Partnerships','Leadership','Social media']]
+  relations: ['Experience · Management','Relations Coordinator','I worked my way up to Relations Coordinator on the management team at JoJe’s Greenville Roleplay. I coordinated partnerships with other servers and created TikTok content to help bring in new members. The community was approaching 20,000 members at the time.',['Partnerships','Leadership','Social media']]
 };
 for (const button of document.querySelectorAll('[data-project]')) {
   button.onclick = () => {
@@ -61,7 +67,7 @@ for (const button of document.querySelectorAll('[data-project]')) {
       el.textContent = c;
       return el;
     }));
-    $('invite').hidden = key !== 'palm';
+    $('invite').href = invites[key];
     $('details').showModal();
   };
 }
